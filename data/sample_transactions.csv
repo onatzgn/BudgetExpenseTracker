@@ -1,0 +1,261 @@
+id,transaction_date,amount,type,category_id,category_name,description,vendor_name,payment_method,currency,exchange_rate
+1,2025-11-01,25000.00,expense,1,Kira (Rent),Kasım ayı ofis kirası,Emlakçı Ahmet,Havale/EFT,TRY,1.0000
+2,2025-11-02,3500.00,expense,3,Faturalar (Utilities),Elektrik faturası - Kasım,BEDAŞ,Havale/EFT,TRY,1.0000
+3,2025-11-03,850.00,expense,4,Ofis Giderleri,Yazıcı kartuşu ve kağıt,Migros,Kredi Kartı,TRY,1.0000
+4,2025-11-04,12500.00,expense,2,Personel (Payroll),Mert maaş - Kasım parça 1,Personel,Havale/EFT,TRY,1.0000
+5,2025-11-04,12500.00,expense,2,Personel (Payroll),Ayşe maaş - Kasım parça 1,Personel,Havale/EFT,TRY,1.0000
+6,2025-11-05,35000.00,income,16,Satış Geliri,ABC Şirketi proje ödemesi,ABC Şirketi,Havale/EFT,TRY,1.0000
+7,2025-11-06,2500.00,expense,5,Pazarlama (Marketing),Google Ads - Kasım,Google,Kredi Kartı,TRY,1.0000
+8,2025-11-07,450.00,expense,7,Yemek (Meals),Takım öğle yemeği,Kebapçı Mahmut,Nakit,TRY,1.0000
+9,2025-11-08,1200.00,expense,6,Seyahat (Travel),Ankara seyahati - uçak bileti,THY,Kredi Kartı,TRY,1.0000
+10,2025-11-08,350.00,expense,6,Seyahat (Travel),Ankara seyahati - taksi,Uber,Kredi Kartı,TRY,1.0000
+11,2025-11-09,15000.00,income,17,Danışmanlık,XYZ Danışmanlık projesi - 1. ödeme,XYZ Holding,Havale/EFT,TRY,1.0000
+12,2025-11-10,750.00,expense,8,Yazılım (Software),Slack aylık abonelik,Slack,Kredi Kartı,USD,32.5000
+13,2025-11-11,320.00,expense,4,Ofis Giderleri,Temizlik malzemeleri,BİM,Nakit,TRY,1.0000
+14,2025-11-12,4500.00,expense,9,Profesyonel Hizmetler,Avukat danışmanlık ücreti,Av. Mehmet Yılmaz,Havale/EFT,TRY,1.0000
+15,2025-11-13,1800.00,expense,10,Ekipman (Equipment),Yeni monitör,MediaMarkt,Kredi Kartı,TRY,1.0000
+16,2025-11-14,25000.00,income,16,Satış Geliri,DEF Şirketi hizmet bedeli,DEF Ltd,Havale/EFT,TRY,1.0000
+17,2025-11-15,1500.00,expense,11,Sigorta (Insurance),İşyeri sigortası - Kasım,Allianz Sigorta,Havale/EFT,TRY,1.0000
+18,2025-11-16,380.00,expense,7,Yemek (Meals),Müşteri yemeği,Nusr-Et,Kredi Kartı,TRY,1.0000
+19,2025-11-17,950.00,expense,3,Faturalar (Utilities),İnternet faturası,Türk Telekom,Otomatik Ödeme,TRY,1.0000
+20,2025-11-18,2800.00,expense,5,Pazarlama (Marketing),Facebook Ads - Kasım,Meta,Kredi Kartı,TRY,1.0000
+21,2025-11-19,1200.00,expense,13,Eğitim (Training),Online kurs - Python eğitimi,Udemy,Kredi Kartı,USD,32.5000
+22,2025-11-20,12500.00,expense,2,Personel (Payroll),Mert maaş - Kasım parça 2,Personel,Havale/EFT,TRY,1.0000
+23,2025-11-20,12500.00,expense,2,Personel (Payroll),Ayşe maaş - Kasım parça 2,Personel,Havale/EFT,TRY,1.0000
+24,2025-11-21,650.00,expense,14,Bakım (Maintenance),Klima bakımı,Teknik Servis,Nakit,TRY,1.0000
+25,2025-11-22,280.00,expense,4,Ofis Giderleri,Kahve ve çay malzemeleri,Starbucks Ofis,Kredi Kartı,TRY,1.0000
+26,2025-11-23,3000.00,expense,12,Vergiler (Taxes),KDV ödemesi - Kasım,Vergi Dairesi,Havale/EFT,TRY,1.0000
+27,2025-11-24,1500.00,expense,6,Seyahat (Travel),İzmir müşteri ziyareti,Pegasus,Kredi Kartı,TRY,1.0000
+28,2025-11-25,8000.00,income,16,Satış Geliri,Küçük proje tamamlama,Mini Proje AŞ,Havale/EFT,TRY,1.0000
+29,2025-11-26,420.00,expense,7,Yemek (Meals),Ofis atıştırmalıkları,A101,Nakit,TRY,1.0000
+30,2025-11-27,1850.00,expense,8,Yazılım (Software),Adobe Creative Cloud,Adobe,Kredi Kartı,USD,32.5000
+31,2025-11-28,550.00,expense,4,Ofis Giderleri,Posta ve kargo giderleri,Yurtiçi Kargo,Nakit,TRY,1.0000
+32,2025-11-29,12000.00,income,17,Danışmanlık,XYZ Danışmanlık projesi - 2. ödeme,XYZ Holding,Havale/EFT,TRY,1.0000
+33,2025-11-30,750.00,expense,15,Diğer Giderler,Çeşitli ofis giderleri,Çeşitli,Nakit,TRY,1.0000
+34,2025-12-01,25000.00,expense,1,Kira (Rent),Aralık ayı ofis kirası,Emlakçı Ahmet,Havale/EFT,TRY,1.0000
+35,2025-12-02,4200.00,expense,3,Faturalar (Utilities),Elektrik faturası - Aralık kış dönemi,BEDAŞ,Havale/EFT,TRY,1.0000
+36,2025-12-03,1100.00,expense,4,Ofis Giderleri,Yeni klavye ve mouse seti,Teknosa,Kredi Kartı,TRY,1.0000
+37,2025-12-04,14000.00,expense,2,Personel (Payroll),Mert maaş - Aralık parça 1,Personel,Havale/EFT,TRY,1.0000
+38,2025-12-04,14000.00,expense,2,Personel (Payroll),Ayşe maaş - Aralık parça 1,Personel,Havale/EFT,TRY,1.0000
+39,2025-12-05,45000.00,income,16,Satış Geliri,GHI Şirketi büyük proje,GHI Holding,Havale/EFT,TRY,1.0000
+40,2025-12-06,3500.00,expense,5,Pazarlama (Marketing),Yılsonu kampanya - Google Ads,Google,Kredi Kartı,TRY,1.0000
+41,2025-12-07,850.00,expense,7,Yemek (Meals),Takım yılsonu kutlaması - bölüm 1,Günaydın Restaurant,Kredi Kartı,TRY,1.0000
+42,2025-12-08,2200.00,expense,6,Seyahat (Travel),Bursa seyahati - araç kiralama,Avis,Kredi Kartı,TRY,1.0000
+43,2025-12-09,20000.00,income,16,Satış Geliri,JKL Şirketi ödeme,JKL Ltd,Havale/EFT,TRY,1.0000
+44,2025-12-10,4500.00,expense,5,Pazarlama (Marketing),Instagram sponsorlu içerik,Meta,Kredi Kartı,TRY,1.0000
+45,2025-12-11,980.00,expense,3,Faturalar (Utilities),Doğalgaz faturası,İGDAŞ,Otomatik Ödeme,TRY,1.0000
+46,2025-12-12,6500.00,expense,9,Profesyonel Hizmetler,Yılsonu muhasebe hizmetleri,SMMM Fatma,Havale/EFT,TRY,1.0000
+47,2025-12-13,3200.00,expense,10,Ekipman (Equipment),Yeni sandalyeler (2 adet),IKEA,Kredi Kartı,TRY,1.0000
+48,2025-12-14,15000.00,income,17,Danışmanlık,Yeni danışmanlık sözleşmesi,MNO AŞ,Havale/EFT,TRY,1.0000
+49,2025-12-15,1500.00,expense,11,Sigorta (Insurance),İşyeri sigortası - Aralık,Allianz Sigorta,Havale/EFT,TRY,1.0000
+50,2025-12-16,1200.00,expense,7,Yemek (Meals),Müşteri toplantısı yemeği,Sunset Grill,Kredi Kartı,TRY,1.0000
+51,2025-12-17,950.00,expense,3,Faturalar (Utilities),İnternet faturası,Türk Telekom,Otomatik Ödeme,TRY,1.0000
+52,2025-12-18,4000.00,expense,5,Pazarlama (Marketing),LinkedIn reklam kampanyası,LinkedIn,Kredi Kartı,USD,32.8000
+53,2025-12-19,850.00,expense,13,Eğitim (Training),Takım eğitim materyalleri,Kitapyurdu,Kredi Kartı,TRY,1.0000
+54,2025-12-20,14000.00,expense,2,Personel (Payroll),Mert maaş - Aralık parça 2,Personel,Havale/EFT,TRY,1.0000
+55,2025-12-20,14000.00,expense,2,Personel (Payroll),Ayşe maaş - Aralık parça 2,Personel,Havale/EFT,TRY,1.0000
+56,2025-12-21,950.00,expense,14,Bakım (Maintenance),Yılsonu temizlik hizmeti,Temizlik AŞ,Nakit,TRY,1.0000
+57,2025-12-22,480.00,expense,4,Ofis Giderleri,Yılbaşı süslemeleri,Koçtaş,Kredi Kartı,TRY,1.0000
+58,2025-12-23,3000.00,expense,12,Vergiler (Taxes),KDV ödemesi - Aralık,Vergi Dairesi,Havale/EFT,TRY,1.0000
+59,2025-12-24,1800.00,expense,7,Yemek (Meals),Yılbaşı takım yemeği,Zuma Istanbul,Kredi Kartı,TRY,1.0000
+60,2025-12-25,22000.00,income,16,Satış Geliri,PQR Şirketi yılsonu ödemesi,PQR Ltd,Havale/EFT,TRY,1.0000
+61,2025-12-26,750.00,expense,8,Yazılım (Software),Zoom Pro abonelik,Zoom,Kredi Kartı,USD,32.8000
+62,2025-12-27,380.00,expense,4,Ofis Giderleri,Pil ve küçük malzeme,Teknosa,Nakit,TRY,1.0000
+63,2025-12-28,5000.00,expense,2,Personel (Payroll),Yılsonu primi - Mert,Personel,Havale/EFT,TRY,1.0000
+64,2025-12-28,5000.00,expense,2,Personel (Payroll),Yılsonu primi - Ayşe,Personel,Havale/EFT,TRY,1.0000
+65,2025-12-29,1200.00,expense,15,Diğer Giderler,Çeşitli yılsonu giderler,Çeşitli,Kredi Kartı,TRY,1.0000
+66,2025-12-30,750.00,expense,6,Seyahat (Travel),Şehiriçi taksi giderleri,BiTaksi,Kredi Kartı,TRY,1.0000
+67,2025-12-31,2000.00,income,18,Diğer Gelir,Banka faiz geliri,Garanti Bankası,Havale/EFT,TRY,1.0000
+68,2026-01-02,25000.00,expense,1,Kira (Rent),Ocak ayı ofis kirası,Emlakçı Ahmet,Havale/EFT,TRY,1.0000
+69,2026-01-03,4800.00,expense,3,Faturalar (Utilities),Elektrik faturası - Ocak kış pik,BEDAŞ,Havale/EFT,TRY,1.0000
+70,2026-01-04,920.00,expense,4,Ofis Giderleri,Yeni yıl ofis malzemeleri,Migros,Kredi Kartı,TRY,1.0000
+71,2026-01-05,12500.00,expense,2,Personel (Payroll),Mert maaş - Ocak parça 1,Personel,Havale/EFT,TRY,1.0000
+72,2026-01-05,12500.00,expense,2,Personel (Payroll),Ayşe maaş - Ocak parça 1,Personel,Havale/EFT,TRY,1.0000
+73,2026-01-06,40000.00,income,16,Satış Geliri,STU Şirketi Q1 proje başlangıcı,STU Holding,Havale/EFT,TRY,1.0000
+74,2026-01-07,3000.00,expense,5,Pazarlama (Marketing),Google Ads - Ocak kampanyası,Google,Kredi Kartı,TRY,1.0000
+75,2026-01-08,520.00,expense,7,Yemek (Meals),Takım öğle yemeği,Midpoint,Kredi Kartı,TRY,1.0000
+76,2026-01-09,1800.00,expense,6,Seyahat (Travel),Antalya konferans - uçak,Pegasus,Kredi Kartı,TRY,1.0000
+77,2026-01-09,650.00,expense,6,Seyahat (Travel),Antalya konferans - otel,Hilton Antalya,Kredi Kartı,TRY,1.0000
+78,2026-01-10,18000.00,income,17,Danışmanlık,VWX Danışmanlık projesi,VWX Ltd,Havale/EFT,TRY,1.0000
+79,2026-01-11,750.00,expense,8,Yazılım (Software),Notion Team abonelik,Notion,Kredi Kartı,USD,33.0000
+80,2026-01-12,280.00,expense,4,Ofis Giderleri,Kahve makinesi temizliği,Servis Plus,Nakit,TRY,1.0000
+81,2026-01-13,4800.00,expense,9,Profesyonel Hizmetler,Q1 hukuk danışmanlığı,Av. Mehmet Yılmaz,Havale/EFT,TRY,1.0000
+82,2026-01-14,1500.00,expense,10,Ekipman (Equipment),Yeni telefon - iş hattı,Apple Store,Kredi Kartı,TRY,1.0000
+83,2026-01-15,28000.00,income,16,Satış Geliri,YZA Şirketi proje ödemesi,YZA AŞ,Havale/EFT,TRY,1.0000
+84,2026-01-16,1800.00,expense,11,Sigorta (Insurance),Yıllık sigorta yenileme,Allianz Sigorta,Havale/EFT,TRY,1.0000
+85,2026-01-17,680.00,expense,7,Yemek (Meals),Müşteri kahve toplantısı,Gloria Jeans,Kredi Kartı,TRY,1.0000
+86,2026-01-18,950.00,expense,3,Faturalar (Utilities),İnternet faturası,Türk Telekom,Otomatik Ödeme,TRY,1.0000
+87,2026-01-19,3500.00,expense,5,Pazarlama (Marketing),Twitter/X reklam,Twitter,Kredi Kartı,USD,33.0000
+88,2026-01-20,1500.00,expense,13,Eğitim (Training),Proje yönetimi kursu,PMI,Kredi Kartı,USD,33.0000
+89,2026-01-20,12500.00,expense,2,Personel (Payroll),Mert maaş - Ocak parça 2,Personel,Havale/EFT,TRY,1.0000
+90,2026-01-20,12500.00,expense,2,Personel (Payroll),Ayşe maaş - Ocak parça 2,Personel,Havale/EFT,TRY,1.0000
+91,2026-01-21,480.00,expense,14,Bakım (Maintenance),Ofis tamir - kapı menteşesi,Usta Ahmet,Nakit,TRY,1.0000
+92,2026-01-22,350.00,expense,4,Ofis Giderleri,Dosya ve klasörler,Kırtasiye Dünyası,Nakit,TRY,1.0000
+93,2026-01-23,3000.00,expense,12,Vergiler (Taxes),KDV ödemesi - Ocak,Vergi Dairesi,Havale/EFT,TRY,1.0000
+94,2026-01-24,1650.00,expense,6,Seyahat (Travel),İstanbul şehiriçi ulaşım - Ocak,Çeşitli,Kredi Kartı,TRY,1.0000
+95,2026-01-25,12000.00,income,16,Satış Geliri,BCD Şirketi küçük proje,BCD Ltd,Havale/EFT,TRY,1.0000
+96,2026-01-26,380.00,expense,7,Yemek (Meals),Ofis atıştırmalıkları,Şok Market,Nakit,TRY,1.0000
+97,2026-01-27,1200.00,expense,8,Yazılım (Software),Figma Pro yenileme,Figma,Kredi Kartı,USD,33.0000
+98,2026-01-28,420.00,expense,4,Ofis Giderleri,Printer bakımı,Epson Servis,Nakit,TRY,1.0000
+99,2026-01-29,8500.00,income,17,Danışmanlık,EFG Danışmanlık ödeme,EFG Holding,Havale/EFT,TRY,1.0000
+100,2026-01-30,580.00,expense,15,Diğer Giderler,Çeşitli küçük giderler,Çeşitli,Nakit,TRY,1.0000
+101,2025-11-05,450.00,expense,7,Yemek (Meals),İş ortağı kahvaltısı,Borsa Restaurant,Kredi Kartı,TRY,1.0000
+102,2025-11-06,1350.00,expense,4,Ofis Giderleri,Projeksiyon cihazı lambası,Vizyoner AV,Kredi Kartı,TRY,1.0000
+103,2025-11-07,2200.00,expense,5,Pazarlama (Marketing),Blog içerik yazımı,Freelancer,Havale/EFT,TRY,1.0000
+104,2025-11-08,680.00,expense,14,Bakım (Maintenance),Elektrik tesisatı kontrolü,Elektrikçi Murat,Nakit,TRY,1.0000
+105,2025-11-09,5500.00,income,16,Satış Geliri,Ek hizmet bedeli,ABC Şirketi,Havale/EFT,TRY,1.0000
+106,2025-11-10,320.00,expense,4,Ofis Giderleri,USB bellekler,Hepsiburada,Kredi Kartı,TRY,1.0000
+107,2025-11-11,1800.00,expense,6,Seyahat (Travel),Kocaeli ziyareti araç,Kiralama AŞ,Kredi Kartı,TRY,1.0000
+108,2025-11-12,580.00,expense,7,Yemek (Meals),Takım kahvesi,Starbucks,Kredi Kartı,TRY,1.0000
+109,2025-11-13,2500.00,expense,5,Pazarlama (Marketing),SEO hizmeti - Kasım,Dijital Ajans,Havale/EFT,TRY,1.0000
+110,2025-11-14,750.00,expense,15,Diğer Giderler,Banka masrafları,İş Bankası,Otomatik,TRY,1.0000
+111,2025-11-15,4200.00,income,17,Danışmanlık,Mini danışmanlık projesi,HIJ Ltd,Havale/EFT,TRY,1.0000
+112,2025-11-16,920.00,expense,3,Faturalar (Utilities),Su faturası,İSKİ,Otomatik Ödeme,TRY,1.0000
+113,2025-11-17,1650.00,expense,10,Ekipman (Equipment),Webcam ve mikrofon seti,Amazon TR,Kredi Kartı,TRY,1.0000
+114,2025-11-18,380.00,expense,7,Yemek (Meals),Çalışan doğum günü pastası,Patisserie,Kredi Kartı,TRY,1.0000
+115,2025-11-19,1200.00,expense,8,Yazılım (Software),Jira Cloud aylık,Atlassian,Kredi Kartı,USD,32.5000
+116,2025-11-20,650.00,expense,4,Ofis Giderleri,Dezenfektan ve hijyen,Migros,Nakit,TRY,1.0000
+117,2025-11-21,3800.00,expense,9,Profesyonel Hizmetler,Patent başvuru danışmanlığı,Patent Ofisi,Havale/EFT,TRY,1.0000
+118,2025-11-22,520.00,expense,6,Seyahat (Travel),Taksi ve ulaşım,BiTaksi,Kredi Kartı,TRY,1.0000
+119,2025-11-23,7500.00,income,16,Satış Geliri,KLM Şirketi ek sipariş,KLM AŞ,Havale/EFT,TRY,1.0000
+120,2025-11-24,280.00,expense,7,Yemek (Meals),Ofis çay servisi,Çaycı,Nakit,TRY,1.0000
+121,2025-11-25,1500.00,expense,13,Eğitim (Training),Excel ileri kurs,Eğitim AŞ,Kredi Kartı,TRY,1.0000
+122,2025-11-26,480.00,expense,4,Ofis Giderleri,Masa organizatörleri,IKEA,Kredi Kartı,TRY,1.0000
+123,2025-11-27,2800.00,expense,5,Pazarlama (Marketing),Video içerik prodüksiyon,Video Prodüksiyon,Havale/EFT,TRY,1.0000
+124,2025-11-28,620.00,expense,14,Bakım (Maintenance),Tuvalet tamiri,Tesisatçı,Nakit,TRY,1.0000
+125,2025-11-29,3500.00,income,18,Diğer Gelir,Eski ekipman satışı,İkinci El,Nakit,TRY,1.0000
+126,2025-11-30,850.00,expense,15,Diğer Giderler,Çeşitli giderler,Çeşitli,Nakit,TRY,1.0000
+127,2025-12-03,550.00,expense,7,Yemek (Meals),Müşteri çay kahve,Kahve Dünyası,Kredi Kartı,TRY,1.0000
+128,2025-12-04,1800.00,expense,4,Ofis Giderleri,Yılsonu ofis düzenlemesi,Dekorasyon,Kredi Kartı,TRY,1.0000
+129,2025-12-05,3200.00,expense,5,Pazarlama (Marketing),E-posta pazarlama aracı,Mailchimp,Kredi Kartı,USD,32.8000
+130,2025-12-06,750.00,expense,14,Bakım (Maintenance),Kapı kilidi değişimi,Çilingir,Nakit,TRY,1.0000
+131,2025-12-07,9500.00,income,16,Satış Geliri,NOP Şirketi hizmet,NOP Ltd,Havale/EFT,TRY,1.0000
+132,2025-12-08,420.00,expense,4,Ofis Giderleri,Hediye ambalaj malzemesi,Kırtasiye,Nakit,TRY,1.0000
+133,2025-12-09,2100.00,expense,6,Seyahat (Travel),Eskişehir ziyareti,Otobüs + Taksi,Kredi Kartı,TRY,1.0000
+134,2025-12-10,680.00,expense,7,Yemek (Meals),Takım akşam yemeği,Meze by Lemon Tree,Kredi Kartı,TRY,1.0000
+135,2025-12-11,3500.00,expense,5,Pazarlama (Marketing),Tanıtım broşürleri baskı,Matbaa AŞ,Havale/EFT,TRY,1.0000
+136,2025-12-12,520.00,expense,15,Diğer Giderler,Kurye giderleri,Getir Kurye,Kredi Kartı,TRY,1.0000
+137,2025-12-13,12500.00,income,17,Danışmanlık,QRS Danışmanlık - faz 1,QRS Holding,Havale/EFT,TRY,1.0000
+138,2025-12-14,880.00,expense,3,Faturalar (Utilities),Cep telefonu hatları,Vodafone,Otomatik Ödeme,TRY,1.0000
+139,2025-12-15,2200.00,expense,10,Ekipman (Equipment),Yedek laptop şarj aleti,Apple Store,Kredi Kartı,TRY,1.0000
+140,2025-12-16,450.00,expense,7,Yemek (Meals),Yılbaşı kurabiyeler,Şekerci,Nakit,TRY,1.0000
+141,2025-12-17,1500.00,expense,8,Yazılım (Software),Grammarly Business,Grammarly,Kredi Kartı,USD,32.8000
+142,2025-12-18,380.00,expense,4,Ofis Giderleri,Takvim ve ajandalar 2026,Kırtasiye Merkezi,Nakit,TRY,1.0000
+143,2025-12-19,4200.00,expense,9,Profesyonel Hizmetler,Yılsonu denetim hazırlık,SMMM Ofisi,Havale/EFT,TRY,1.0000
+144,2025-12-20,720.00,expense,6,Seyahat (Travel),Metro ve marmaray kartları,İETT,Nakit,TRY,1.0000
+145,2025-12-21,6800.00,income,16,Satış Geliri,TUV Şirketi küçük iş,TUV Ltd,Havale/EFT,TRY,1.0000
+146,2025-12-22,320.00,expense,7,Yemek (Meals),Ofis içecekleri,Getir,Kredi Kartı,TRY,1.0000
+147,2025-12-23,1800.00,expense,13,Eğitim (Training),Yeni yıl eğitim planı,Eğitim Danışmanı,Havale/EFT,TRY,1.0000
+148,2025-12-24,550.00,expense,4,Ofis Giderleri,Çöp kovası ve temizlik,Koçtaş,Nakit,TRY,1.0000
+149,2025-12-25,2800.00,expense,5,Pazarlama (Marketing),Sosyal medya yönetimi,SM Ajans,Havale/EFT,TRY,1.0000
+150,2025-12-26,480.00,expense,14,Bakım (Maintenance),Işık armatürü değişimi,Elektrikçi,Nakit,TRY,1.0000
+151,2025-12-27,5200.00,income,18,Diğer Gelir,Depozito iadesi,Eski Ofis,Havale/EFT,TRY,1.0000
+152,2025-12-28,680.00,expense,15,Diğer Giderler,Hediyeler - iş ortakları,Hediye Mağazası,Kredi Kartı,TRY,1.0000
+153,2025-12-29,1200.00,expense,3,Faturalar (Utilities),Kış ek ısınma - soba,Soba gideri,Nakit,TRY,1.0000
+154,2025-12-30,3500.00,expense,2,Personel (Payroll),Part-time çalışan - Aralık,Personel,Havale/EFT,TRY,1.0000
+155,2025-12-31,950.00,expense,7,Yemek (Meals),Yılbaşı gecesi yemek,Restaurant,Kredi Kartı,TRY,1.0000
+156,2026-01-02,480.00,expense,7,Yemek (Meals),Yeni yıl kahvaltısı takım,Kahvaltıcı,Kredi Kartı,TRY,1.0000
+157,2026-01-03,1650.00,expense,4,Ofis Giderleri,Yeni yıl temizlik malz,Temizlik Market,Kredi Kartı,TRY,1.0000
+158,2026-01-04,2800.00,expense,5,Pazarlama (Marketing),Q1 reklam planı,Reklam Ajansı,Havale/EFT,TRY,1.0000
+159,2026-01-05,680.00,expense,14,Bakım (Maintenance),Klima filtre değişimi,Teknik Servis,Nakit,TRY,1.0000
+160,2026-01-06,7500.00,income,16,Satış Geliri,WXY Şirketi ek iş,WXY Ltd,Havale/EFT,TRY,1.0000
+161,2026-01-07,350.00,expense,4,Ofis Giderleri,Bardak ve tabaklar,IKEA,Kredi Kartı,TRY,1.0000
+162,2026-01-08,1950.00,expense,6,Seyahat (Travel),Konya fuarı ulaşım,THY,Kredi Kartı,TRY,1.0000
+163,2026-01-09,550.00,expense,7,Yemek (Meals),Fuar yemekleri,Restoran,Nakit,TRY,1.0000
+164,2026-01-10,3200.00,expense,5,Pazarlama (Marketing),Google Display Network,Google,Kredi Kartı,TRY,1.0000
+165,2026-01-11,420.00,expense,15,Diğer Giderler,Banka komisyonları,Banka,Otomatik,TRY,1.0000
+166,2026-01-12,16000.00,income,17,Danışmanlık,ZAB Danışmanlık projesi,ZAB AŞ,Havale/EFT,TRY,1.0000
+167,2026-01-13,1100.00,expense,3,Faturalar (Utilities),Yüksek elektrik - kış,BEDAŞ,Havale/EFT,TRY,1.0000
+168,2026-01-14,2500.00,expense,10,Ekipman (Equipment),External SSD sürücü,MediaMarkt,Kredi Kartı,TRY,1.0000
+169,2026-01-15,380.00,expense,7,Yemek (Meals),Çalışan doğum günü,Pasta Dükkanı,Nakit,TRY,1.0000
+170,2026-01-16,1800.00,expense,8,Yazılım (Software),Canva Pro yenileme,Canva,Kredi Kartı,USD,33.0000
+171,2026-01-17,280.00,expense,4,Ofis Giderleri,Posta pulları,PTT,Nakit,TRY,1.0000
+172,2026-01-18,4500.00,expense,9,Profesyonel Hizmetler,Vergi danışmanlığı,Mali Müşavir,Havale/EFT,TRY,1.0000
+173,2026-01-19,850.00,expense,6,Seyahat (Travel),Şehiriçi toplantı ulaşım,Taksi,Kredi Kartı,TRY,1.0000
+174,2026-01-20,9500.00,income,16,Satış Geliri,CDE Şirketi ara ödeme,CDE Ltd,Havale/EFT,TRY,1.0000
+175,2026-01-21,320.00,expense,7,Yemek (Meals),Ofis meyve sepeti,Meyve AŞ,Nakit,TRY,1.0000
+176,2026-01-22,2200.00,expense,13,Eğitim (Training),Liderlik eğitimi,Eğitim Merkezi,Havale/EFT,TRY,1.0000
+177,2026-01-23,480.00,expense,4,Ofis Giderleri,Depolama kutuları,Koçtaş,Kredi Kartı,TRY,1.0000
+178,2026-01-24,3500.00,expense,5,Pazarlama (Marketing),Podcast sponsorluk,Podcast Ajansı,Havale/EFT,TRY,1.0000
+179,2026-01-25,550.00,expense,14,Bakım (Maintenance),Halı yıkama,Temizlik Hizmeti,Nakit,TRY,1.0000
+180,2026-01-26,4200.00,income,18,Diğer Gelir,Referans komisyonu,Ortak Firma,Havale/EFT,TRY,1.0000
+181,2026-01-27,620.00,expense,15,Diğer Giderler,Çeşitli masraflar,Çeşitli,Nakit,TRY,1.0000
+182,2026-01-28,1500.00,expense,3,Faturalar (Utilities),Doğalgaz faturası - Ocak,İGDAŞ,Otomatik Ödeme,TRY,1.0000
+183,2026-01-29,2800.00,expense,2,Personel (Payroll),Stajyer maaşı,Personel,Havale/EFT,TRY,1.0000
+184,2026-01-30,750.00,expense,7,Yemek (Meals),Ay sonu takım yemeği,Lokanta,Kredi Kartı,TRY,1.0000
+185,2025-11-03,1200.00,expense,5,Pazarlama (Marketing),Kartvizit baskısı,Matbaa,Havale/EFT,TRY,1.0000
+186,2025-11-07,450.00,expense,4,Ofis Giderleri,Çay ve kahve stoku,Makro Market,Nakit,TRY,1.0000
+187,2025-11-11,3500.00,expense,10,Ekipman (Equipment),UPS kesintisiz güç,Teknosa,Kredi Kartı,TRY,1.0000
+188,2025-11-15,280.00,expense,7,Yemek (Meals),Ofis atıştırmalık,A101,Nakit,TRY,1.0000
+189,2025-11-19,1850.00,expense,6,Seyahat (Travel),Sakarya müşteri ziyareti,Araç + Yol,Kredi Kartı,TRY,1.0000
+190,2025-11-23,650.00,expense,14,Bakım (Maintenance),WC armatür değişimi,Tesisatçı,Nakit,TRY,1.0000
+191,2025-11-27,4800.00,income,16,Satış Geliri,RST Şirketi ödeme,RST AŞ,Havale/EFT,TRY,1.0000
+192,2025-12-03,1100.00,expense,5,Pazarlama (Marketing),Banner tasarım,Grafiker,Havale/EFT,TRY,1.0000
+193,2025-12-07,380.00,expense,4,Ofis Giderleri,Post-it ve yapışkanlar,Kırtasiye,Nakit,TRY,1.0000
+194,2025-12-11,2800.00,expense,10,Ekipman (Equipment),Kablosuz kulaklık seti,Apple Store,Kredi Kartı,TRY,1.0000
+195,2025-12-15,320.00,expense,7,Yemek (Meals),Çalışan kahve ikramı,Starbucks,Kredi Kartı,TRY,1.0000
+196,2025-12-19,2200.00,expense,6,Seyahat (Travel),Bodrum iş gezisi,Uçak,Kredi Kartı,TRY,1.0000
+197,2025-12-23,580.00,expense,14,Bakım (Maintenance),Elektrik priz ekleme,Elektrikçi,Nakit,TRY,1.0000
+198,2025-12-27,8500.00,income,16,Satış Geliri,UVW Şirketi final ödeme,UVW Ltd,Havale/EFT,TRY,1.0000
+199,2026-01-03,1350.00,expense,5,Pazarlama (Marketing),Yeni yıl kartları,Matbaa,Havale/EFT,TRY,1.0000
+200,2026-01-07,420.00,expense,4,Ofis Giderleri,Kalem ve silgi seti,Kırtasiye,Nakit,TRY,1.0000
+201,2026-01-11,3200.00,expense,10,Ekipman (Equipment),Tablet - sunum için,MediaMarkt,Kredi Kartı,TRY,1.0000
+202,2026-01-15,280.00,expense,7,Yemek (Meals),Öğle yemeği toplantı,Cafe,Nakit,TRY,1.0000
+203,2026-01-19,1950.00,expense,6,Seyahat (Travel),Gaziantep müşteri ziyaret,Uçak,Kredi Kartı,TRY,1.0000
+204,2026-01-23,720.00,expense,14,Bakım (Maintenance),Klima servis,Teknik,Nakit,TRY,1.0000
+205,2026-01-27,11500.00,income,16,Satış Geliri,FGH Şirketi Q1 başlangıç,FGH AŞ,Havale/EFT,TRY,1.0000
+206,2025-11-05,150.00,expense,15,Diğer Giderler,ATM komisyon,Banka,Otomatik,TRY,1.0000
+207,2025-11-10,2500.00,expense,13,Eğitim (Training),İngilizce kursu,Dil Okulu,Kredi Kartı,TRY,1.0000
+208,2025-11-15,1800.00,expense,8,Yazılım (Software),GitHub Enterprise,GitHub,Kredi Kartı,USD,32.5000
+209,2025-11-20,3200.00,income,17,Danışmanlık,Mini proje danışmanlık,XY Şirketi,Havale/EFT,TRY,1.0000
+210,2025-11-25,580.00,expense,3,Faturalar (Utilities),Telsiz telefon hatları,Turkcell,Otomatik,TRY,1.0000
+211,2025-12-02,1650.00,expense,10,Ekipman (Equipment),Mouse pad ve bilek desteği,Amazon TR,Kredi Kartı,TRY,1.0000
+212,2025-12-08,120.00,expense,15,Diğer Giderler,Park ücreti,Otopark,Nakit,TRY,1.0000
+213,2025-12-14,2800.00,expense,13,Eğitim (Training),Sunum teknikleri eğitimi,Eğitim AŞ,Havale/EFT,TRY,1.0000
+214,2025-12-20,2100.00,expense,8,Yazılım (Software),Miro Team yenileme,Miro,Kredi Kartı,USD,32.8000
+215,2025-12-26,4500.00,income,17,Danışmanlık,Yılsonu danışmanlık,MN Holding,Havale/EFT,TRY,1.0000
+216,2026-01-04,720.00,expense,3,Faturalar (Utilities),Su faturası - Ocak,İSKİ,Otomatik,TRY,1.0000
+217,2026-01-10,1950.00,expense,10,Ekipman (Equipment),Kablo düzenleyici set,Teknosa,Kredi Kartı,TRY,1.0000
+218,2026-01-16,180.00,expense,15,Diğer Giderler,Otopark - aylık,İSPARK,Otomatik,TRY,1.0000
+219,2026-01-22,3500.00,expense,13,Eğitim (Training),Data analizi kursu,Online Platform,Kredi Kartı,USD,33.0000
+220,2026-01-28,2500.00,expense,8,Yazılım (Software),Monday.com yenileme,Monday,Kredi Kartı,USD,33.0000
+221,2025-11-08,250.00,expense,7,Yemek (Meals),Çay saati - müşteri,Çay Bahçesi,Nakit,TRY,1.0000
+222,2025-11-16,3800.00,expense,5,Pazarlama (Marketing),Açıkhava reklam,Billboard AŞ,Havale/EFT,TRY,1.0000
+223,2025-11-24,950.00,expense,4,Ofis Giderleri,Plastik dosya ve raflar,Office Depot,Kredi Kartı,TRY,1.0000
+224,2025-12-04,280.00,expense,7,Yemek (Meals),Sabah meeting kahvaltı,Cafe,Nakit,TRY,1.0000
+225,2025-12-12,4200.00,expense,5,Pazarlama (Marketing),Dergi ilanı,Dergi Yayınevi,Havale/EFT,TRY,1.0000
+226,2025-12-20,750.00,expense,4,Ofis Giderleri,Lamba ve aydınlatma,Bauhaus,Kredi Kartı,TRY,1.0000
+227,2026-01-06,320.00,expense,7,Yemek (Meals),Sabah toplantı ikram,Pastane,Nakit,TRY,1.0000
+228,2026-01-14,3800.00,expense,5,Pazarlama (Marketing),YouTube reklamları,Google,Kredi Kartı,TRY,1.0000
+229,2026-01-22,850.00,expense,4,Ofis Giderleri,Çerçeve ve dekorasyon,IKEA,Kredi Kartı,TRY,1.0000
+230,2025-11-12,100.00,expense,15,Diğer Giderler,Bahşiş ve küçük harcama,Çeşitli,Nakit,TRY,1.0000
+231,2025-11-18,1500.00,expense,11,Sigorta (Insurance),Araç kasko - şirket aracı,Anadolu Sigorta,Havale/EFT,TRY,1.0000
+232,2025-11-26,2800.00,expense,12,Vergiler (Taxes),Stopaj ödemesi,Vergi Dairesi,Havale/EFT,TRY,1.0000
+233,2025-12-06,150.00,expense,15,Diğer Giderler,Kapıcı bahşişi,Bina,Nakit,TRY,1.0000
+234,2025-12-16,1800.00,expense,11,Sigorta (Insurance),Sağlık sigortası - çalışan,Axa Sigorta,Havale/EFT,TRY,1.0000
+235,2025-12-24,3200.00,expense,12,Vergiler (Taxes),Geçici vergi - Q4,Vergi Dairesi,Havale/EFT,TRY,1.0000
+236,2026-01-08,120.00,expense,15,Diğer Giderler,Yılbaşı bahşişleri,Çeşitli,Nakit,TRY,1.0000
+237,2026-01-18,2100.00,expense,11,Sigorta (Insurance),İşyeri yangın sigortası,HDI Sigorta,Havale/EFT,TRY,1.0000
+238,2026-01-26,3500.00,expense,12,Vergiler (Taxes),MTV ödemesi,Vergi Dairesi,Havale/EFT,TRY,1.0000
+239,2025-11-04,6500.00,income,16,Satış Geliri,IJK Şirketi başlangıç,IJK Ltd,Havale/EFT,TRY,1.0000
+240,2025-11-14,8200.00,income,16,Satış Geliri,LMN Şirketi ödeme,LMN AŞ,Havale/EFT,TRY,1.0000
+241,2025-11-24,5500.00,income,17,Danışmanlık,OPQ Danışmanlık,OPQ Ltd,Havale/EFT,TRY,1.0000
+242,2025-12-04,7800.00,income,16,Satış Geliri,RST Şirketi ek ödeme,RST AŞ,Havale/EFT,TRY,1.0000
+243,2025-12-14,11000.00,income,16,Satış Geliri,UVW Şirketi ara ödeme,UVW Ltd,Havale/EFT,TRY,1.0000
+244,2025-12-24,6200.00,income,17,Danışmanlık,XYZ Danışmanlık yılsonu,XYZ Holding,Havale/EFT,TRY,1.0000
+245,2026-01-04,9200.00,income,16,Satış Geliri,ABC Şirketi yeni proje,ABC Şirketi,Havale/EFT,TRY,1.0000
+246,2026-01-14,7500.00,income,16,Satış Geliri,DEF Şirketi devam,DEF Ltd,Havale/EFT,TRY,1.0000
+247,2026-01-24,5800.00,income,17,Danışmanlık,GHI Danışmanlık Q1,GHI Holding,Havale/EFT,TRY,1.0000
+248,2025-11-09,50.00,expense,8,Yazılım (Software),App Store küçük uygulama,Apple,Kredi Kartı,USD,32.5000
+249,2025-12-09,75.00,expense,8,Yazılım (Software),Play Store uygulama,Google,Kredi Kartı,USD,32.8000
+250,2026-01-09,100.00,expense,8,Yazılım (Software),SaaS deneme geçişi,SaaS Vendor,Kredi Kartı,EUR,35.5000
+251,2025-11-22,85.00,expense,8,Yazılım (Software),Domain yenileme,GoDaddy,Kredi Kartı,USD,32.5000
+252,2025-12-22,120.00,expense,8,Yazılım (Software),SSL sertifika,DigiCert,Kredi Kartı,USD,32.8000
+253,2026-01-22,95.00,expense,8,Yazılım (Software),CDN hizmeti,Cloudflare,Kredi Kartı,USD,33.0000
+254,2025-11-28,45.00,expense,15,Diğer Giderler,Bağış - hayır kurumu,Kızılay,Kredi Kartı,TRY,1.0000
+255,2026-01-28,50.00,expense,15,Diğer Giderler,Bağış - eğitim vakfı,TEGV,Kredi Kartı,TRY,1.0000
+256,2025-11-06,1250.00,expense,6,Seyahat (Travel),Trabzon müşteri ziyareti,THY,Kredi Kartı,TRY,1.0000
+257,2025-12-06,1450.00,expense,6,Seyahat (Travel),Diyarbakır iş gezisi,Pegasus,Kredi Kartı,TRY,1.0000
+258,2026-01-06,1680.00,expense,6,Seyahat (Travel),Adana fuar ziyareti,THY,Kredi Kartı,TRY,1.0000
+259,2025-11-16,850.00,expense,7,Yemek (Meals),İş yemeği - önemli müşteri,Fish Var Balık,Kredi Kartı,TRY,1.0000
+260,2025-12-16,1100.00,expense,7,Yemek (Meals),Yılsonu özel yemek,Mikla,Kredi Kartı,TRY,1.0000

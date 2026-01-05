@@ -1,0 +1,46 @@
+id,category_id,category_name,month,amount,notes
+1,1,Kira (Rent),2025-11-01,25000.00,November rent
+2,1,Kira (Rent),2025-12-01,25000.00,December rent
+3,1,Kira (Rent),2026-01-01,25000.00,January rent
+4,2,Personel (Payroll),2025-11-01,45000.00,November payroll budget
+5,2,Personel (Payroll),2025-12-01,48000.00,December payroll budget - includes bonus
+6,2,Personel (Payroll),2026-01-01,45000.00,January payroll budget
+7,3,Faturalar (Utilities),2025-11-01,3500.00,November utilities
+8,3,Faturalar (Utilities),2025-12-01,4000.00,December utilities - winter heating
+9,3,Faturalar (Utilities),2026-01-01,4500.00,January utilities - peak winter
+10,4,Ofis Giderleri (Office Supplies),2025-11-01,2000.00,November office supplies
+11,4,Ofis Giderleri (Office Supplies),2025-12-01,2500.00,December office supplies
+12,4,Ofis Giderleri (Office Supplies),2026-01-01,2000.00,January office supplies
+13,5,Pazarlama (Marketing),2025-11-01,8000.00,November marketing
+14,5,Pazarlama (Marketing),2025-12-01,12000.00,December marketing - year-end campaign
+15,5,Pazarlama (Marketing),2026-01-01,10000.00,January marketing
+16,6,Seyahat (Travel),2025-11-01,5000.00,November travel
+17,6,Seyahat (Travel),2025-12-01,3000.00,December travel - reduced
+18,6,Seyahat (Travel),2026-01-01,5000.00,January travel
+19,7,Yemek (Meals),2025-11-01,2500.00,November meals
+20,7,Yemek (Meals),2025-12-01,4000.00,December meals - team celebrations
+21,7,Yemek (Meals),2026-01-01,2500.00,January meals
+22,8,Yazılım (Software),2025-11-01,3000.00,November software
+23,8,Yazılım (Software),2025-12-01,3000.00,December software
+24,8,Yazılım (Software),2026-01-01,3500.00,January software - new tools
+25,9,Profesyonel Hizmetler,2025-11-01,5000.00,November professional services
+26,9,Profesyonel Hizmetler,2025-12-01,8000.00,December - year-end accounting
+27,9,Profesyonel Hizmetler,2026-01-01,5000.00,January professional services
+28,10,Ekipman (Equipment),2025-11-01,2000.00,November equipment
+29,10,Ekipman (Equipment),2025-12-01,5000.00,December equipment - upgrades
+30,10,Ekipman (Equipment),2026-01-01,2000.00,January equipment
+31,11,Sigorta (Insurance),2025-11-01,1500.00,November insurance
+32,11,Sigorta (Insurance),2025-12-01,1500.00,December insurance
+33,11,Sigorta (Insurance),2026-01-01,1800.00,January insurance - annual renewal
+34,12,Vergiler (Taxes),2025-11-01,3000.00,November taxes
+35,12,Vergiler (Taxes),2025-12-01,3000.00,December taxes
+36,12,Vergiler (Taxes),2026-01-01,3000.00,January taxes
+37,13,Eğitim (Training),2025-11-01,1500.00,November training
+38,13,Eğitim (Training),2025-12-01,1000.00,December training
+39,13,Eğitim (Training),2026-01-01,2000.00,January training - new year programs
+40,14,Bakım (Maintenance),2025-11-01,1000.00,November maintenance
+41,14,Bakım (Maintenance),2025-12-01,1500.00,December maintenance
+42,14,Bakım (Maintenance),2026-01-01,1000.00,January maintenance
+43,15,Diğer Giderler,2025-11-01,1500.00,November other
+44,15,Diğer Giderler,2025-12-01,2000.00,December other
+45,15,Diğer Giderler,2026-01-01,1500.00,January other

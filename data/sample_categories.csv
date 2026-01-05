@@ -1,0 +1,19 @@
+id,name,type,description,icon,is_system,is_active
+1,Kira (Rent),expense,Office and facility rent payments,🏢,1,1
+2,Personel (Payroll),expense,"Salaries, wages, and benefits",👥,1,1
+3,Faturalar (Utilities),expense,"Electricity, water, gas, internet",💡,1,1
+4,Ofis Giderleri (Office Supplies),expense,"Stationery, printer supplies, small equipment",📎,1,1
+5,Pazarlama (Marketing),expense,"Advertising, promotions, campaigns",📢,1,1
+6,Seyahat (Travel),expense,"Business travel, transportation, accommodation",✈️,1,1
+7,Yemek (Meals),expense,"Business meals, team lunches, client entertainment",🍽️,1,1
+8,Yazılım (Software),expense,"Software licenses, subscriptions, SaaS",💻,1,1
+9,Profesyonel Hizmetler (Professional Services),expense,"Legal, accounting, consulting fees",⚖️,1,1
+10,Ekipman (Equipment),expense,"Hardware, machinery, furniture",🖥️,1,1
+11,Sigorta (Insurance),expense,"Business insurance, health insurance",🛡️,1,1
+12,Vergiler (Taxes),expense,"Business taxes, duties",🏛️,1,1
+13,Eğitim (Training),expense,"Employee training, courses, certifications",📚,1,1
+14,Bakım (Maintenance),expense,"Repairs, maintenance, cleaning services",🔧,1,1
+15,Diğer Giderler (Other Expenses),expense,Miscellaneous expenses,📋,1,1
+16,Satış Geliri (Sales Revenue),income,Revenue from product/service sales,💰,1,1
+17,Danışmanlık (Consulting),income,Consulting and advisory fees,🎯,1,1
+18,Diğer Gelir (Other Income),income,"Interest, refunds, miscellaneous income",📈,1,1
